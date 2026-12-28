@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lunaire"
+version = "1.0.0"
+description = "Absurd prints drawn in Python, after a 1470 painting by Paolo Uccello"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy", "opencv-python-headless"]
+
+[tool.setuptools]
+packages = ["lunaire"]
+
+[tool.setuptools.package-data]
+lunaire = ["cast.npz"]
